@@ -1,1 +1,1 @@
-# ## ### ### ### ### ### ### Welcome to the webapp wiki!
+## Welcome to the webapp wiki!
